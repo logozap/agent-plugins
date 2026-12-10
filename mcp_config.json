@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "logozap": {
+      "serverUrl": "https://logozap.ai/api/website/bridge/mcp"
+    }
+  }
+}

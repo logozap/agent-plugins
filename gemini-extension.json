@@ -1,0 +1,10 @@
+{
+  "name": "logozap",
+  "version": "0.1.0",
+  "description": "Work on a website page you have open in LogoZap, and be seen doing it.",
+  "mcpServers": {
+    "logozap": {
+      "httpUrl": "https://logozap.ai/api/website/bridge/mcp"
+    }
+  }
+}
