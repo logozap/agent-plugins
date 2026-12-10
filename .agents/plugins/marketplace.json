@@ -1,0 +1,20 @@
+{
+  "name": "logozap",
+  "interface": {
+    "displayName": "LogoZap"
+  },
+  "plugins": [
+    {
+      "name": "logozap",
+      "source": {
+        "source": "local",
+        "path": "./plugins/logozap"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
