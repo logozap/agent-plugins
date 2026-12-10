@@ -17,9 +17,8 @@ Your own agent works on a website page you have open in LogoZap, and you watch i
 
 ```sh
 codex plugin marketplace add logozap/agent-plugins
+codex plugin add logozap@logozap
 ```
-
-Then open `codex`, run `/plugins` and install LogoZap.
 
 **Antigravity** (Google)
 
