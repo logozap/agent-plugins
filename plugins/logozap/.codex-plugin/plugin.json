@@ -1,0 +1,36 @@
+{
+  "name": "logozap",
+  "version": "0.1.0",
+  "description": "Work on a website page you have open in LogoZap, and be seen doing it.",
+  "author": {
+    "name": "LogoZap",
+    "url": "https://logozap.ai"
+  },
+  "homepage": "https://logozap.ai",
+  "repository": "https://github.com/logozap/agent-plugins",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "LogoZap",
+    "shortDescription": "Work on a page open in LogoZap",
+    "longDescription": "Codex works on a website page you have open in LogoZap while you watch. It reads the page, changes words, pictures, layout and looks at each screen size, builds new sections and checks its own work.",
+    "developerName": "LogoZap",
+    "category": "Design",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://logozap.ai",
+    "privacyPolicyURL": "https://logozap.ai/privacy",
+    "termsOfServiceURL": "https://logozap.ai/terms",
+    "brandColor": "#2138e0",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Connect to LogoZap with the code I give you",
+      "Build a pricing section on my LogoZap page",
+      "Check my LogoZap page on a phone and fix what you find"
+    ]
+  }
+}
