@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "logozap",
+  "version": "0.1.0",
+  "description": "Work on a website page you have open in LogoZap, and be seen doing it.",
+  "author": {
+    "name": "LogoZap",
+    "url": "https://logozap.ai"
+  },
+  "homepage": "https://logozap.ai",
+  "repository": "https://github.com/logozap/agent-plugins",
+  "license": "MIT"
+}
