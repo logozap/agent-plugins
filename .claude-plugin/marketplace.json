@@ -1,0 +1,17 @@
+{
+  "name": "logozap",
+  "owner": {
+    "name": "LogoZap",
+    "url": "https://logozap.ai"
+  },
+  "metadata": {
+    "description": "LogoZap for your agent."
+  },
+  "plugins": [
+    {
+      "name": "logozap",
+      "source": "./plugins/logozap",
+      "description": "Work on a website page you have open in LogoZap, and be seen doing it."
+    }
+  ]
+}
